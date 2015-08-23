@@ -7,5 +7,5 @@ What this allows you to do is simply add a custom html form and the parameters t
 While this doesn't offer too much flexibility, it does make it easy to write really simple one off scripts for users to try out. 
 
 You will have to edit two files to make everything work seamlessly. 
-1. Edit templates/homepage.html to modify exactly the form parameters
-2. Edit worker.py, specifically the custom_worker_task function in order to do what you want. Just make sure you output what you want returned to the user in the output_folder. All form parameters, including paths to the input files are in the input_parameters dictionary. 
+* Edit templates/homepage.html to modify exactly the form parameters
+* Edit worker.py, specifically the custom_worker_task function in order to do what you want. Just make sure you output what you want returned to the user in the output_folder. All form parameters, including paths to the input files are in the input_parameters dictionary. 
